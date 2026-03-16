@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>كاتبة | مدونة فخمة</title>
+    <!-- Font Awesome 6 (مجاني) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- خطوط عربية فخمة من Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;700&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="site-wrapper">
+        <!-- رأس الموقع مع الزرين -->
+        <header class="header">
+            <div class="logo">
+                <h1><i class="fas fa-feather-alt"></i> كاتبة</h1>
+            </div>
+            <div class="header-buttons">
+                <button id="settingsBtn" class="btn-glass"><i class="fas fa-cog"></i> الإعدادات</button>
+                <button id="menuBtn" class="btn-glass"><i class="fas fa-bars"></i> القائمة</button>
+                <!-- القائمة المنسدلة (تظهر بالضغط على زر القائمة) -->
+                <div id="dropdownMenu" class="dropdown-menu hidden">
+                    <ul>
+                        <li id="goToHome"><i class="fas fa-home"></i> الرئيسية</li>
+                        <li id="goToTestimonials"><i class="fas fa-certificate"></i> الشهادات</li>
+                        <li id="goToWritings"><i class="fas fa-pen-fancy"></i> الكتابات</li>
+                        <li id="goToGift"><i class="fas fa-gift"></i> هدية نثرية</li>
+                        <li id="goToAuthor"><i class="fas fa-user"></i> معلومات الكاتبة</li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <!-- لوحة الإعدادات (تظهر بالضغط على زر الإعدادات) -->
+        <div id="settingsPanel" class="settings-panel hidden">
+            <h3><i class="fas fa-palette"></i> ألوان الموقع</h3>
+            <div class="color-options">
+                <button class="theme-btn" data-theme="default">الذهبي الداكن</button>
+                <button class="theme-btn" data-theme="light">الفاتح</button>
+                <button class="theme-btn" data-theme="emerald">الزمرد</button>
+                <button class="theme-btn" data-theme="sapphire">الياقوت</button>
+                <button class="theme-btn" data-theme="ruby">المرجان</button>
+                <button class="theme-btn" data-theme="amethyst">الجمشت</button>
+            </div>
+            <!-- ميزات إضافية متقدمة -->
+            <div class="extra-features">
+                <h4>ميزات إضافية</h4>
+                <label><input type="checkbox" id="reduceMotion"> تقليل الحركة</label>
+                <label><input type="checkbox" id="showShadows"> إظهار الظلال</label>
+                <label><input type="checkbox" id="nightMode"> الوضع الليلي</label>
+                <label><input type="range" id="fontSize" min="0.8" max="1.5" step="0.1" value="1"> حجم الخط (<span id="fontSizeValue">100%</span>)</label>
+                <label><input type="checkbox" id="hideBackgrounds"> إخفاء الخلفيات المتحركة</label>
+            </div>
+        </div>
+
+        <!-- المحتوى الرئيسي المتغير -->
+        <main id="mainContent" class="main-content">
+            <!-- الصفحة الرئيسية -->
+            <section id="homePage" class="page active">
+                <div class="home-text">
+                    <h2 class="glitch-text">حين تكتب... تحلق</h2>
+                    <p>الكتابة هي البصمة الصامتة للروح، وهي النافذة التي نهرب منها إلى عوالم لا تعترف بالحدود.</p>
+                </div>
+                <!-- خلفية متحركة: أقلام وورق -->
+                <div class="floating-elements home-bg">
+                    <i class="fas fa-pen float-item" style="top: 20%; left: 10%; animation-duration: 8s;"></i>
+                    <i class="fas fa-pencil-alt float-item" style="top: 60%; right: 15%; animation-duration: 11s;"></i>
+                    <i class="fas fa-feather-alt float-item" style="top: 30%; right: 25%; animation-duration: 9s;"></i>
+                    <i class="fas fa-scroll float-item" style="bottom: 20%; left: 20%; animation-duration: 12s;"></i>
+                    <i class="fas fa-paper-plane float-item" style="top: 70%; left: 30%; animation-duration: 10s;"></i>
+                    <i class="fas fa-sticky-note float-item" style="bottom: 15%; right: 10%; animation-duration: 14s;"></i>
+                </div>
+            </section>
+
+            <!-- صفحة الشهادات -->
+            <section id="testimonialsPage" class="page hidden">
+                <h2 class="section-title"><i class="fas fa-certificate"></i> شهادات</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card"><img src="WhatsApp Image 2026-03-16 at 5.00.35 PM (1).jpeg" alt="شهادة 1"></div>
+                    <div class="testimonial-card"><img src="WhatsApp Image 2026-03-16 at 5.00.35 PM.jpeg" alt="شهادة 2"></div>
+                    <div class="testimonial-card"><img src="WhatsApp Image 2026-03-16 at 5.00.36 PM (1).jpeg" alt="شهادة 3"></div>
+                    <div class="testimonial-card"><img src="WhatsApp Image 2026-03-16 at 5.00.36 PM.jpeg" alt="شهادة 4"></div>
+                </div>
+                <!-- خلفية متحركة: شهادات مصغرة -->
+                <div class="floating-elements testimonials-bg">
+                    <i class="fas fa-certificate float-item" style="top: 15%; left: 5%; animation-duration: 15s;"></i>
+                    <i class="fas fa-award float-item" style="top: 40%; right: 10%; animation-duration: 12s;"></i>
+                    <i class="fas fa-medal float-item" style="bottom: 30%; left: 15%; animation-duration: 18s;"></i>
+                    <i class="fas fa-star float-item" style="top: 70%; right: 20%; animation-duration: 14s;"></i>
+                    <i class="fas fa-ribbon float-item" style="bottom: 10%; left: 30%; animation-duration: 16s;"></i>
+                </div>
+            </section>
+
+            <!-- صفحة الكتابات (نصوص الشاعرة + نصوص إضافية) -->
+            <section id="writingsPage" class="page hidden">
+                <h2 class="section-title"><i class="fas fa-pen-fancy"></i> كتابات</h2>
+                <div class="writings-container">
+                    <!-- نصوص الشاعرة -->
+                    <div class="writing-card">دائماً يحاربون المنفرد لأنه لم يستطع أحد ضمه إلي القطيع</div>
+                    <div class="writing-card">ناصية الحلم ... مليئة بالضحايا</div>
+                    <div class="writing-card">العاقل خصيم نفسه ... أؤمن أنَ محاسبة النفس أصدق أشكال الوعي</div>
+                    <div class="writing-card">لدي مشكلة في الثقة أساساً لا أستطيع الوثوق بأحد</div>
+                    <div class="writing-card">ضاحكه المبسم قصيرة القامة لكن عيناها الجميلتان يعكسان انكسارها ...</div>
+                    <div class="writing-card">لم أكن أدرك أن تحتل قلبي لهذه الدرجة لا سامحك الله لماذا خذلته؟ ...</div>
+                    <div class="writing-card">لماذا حطمت هذا القلب ألم يرضيك مدى حبي؟</div>
+                    <div class="writing-card">أحياناً شعور وأحياناً فراق لكن الفراق يمتلك قلبي أكثر ...</div>
+                    <div class="writing-card">أردتُ أن أوبخه لكن عندما نظرتُ إلى عيناه الجملتان وقفتُ صامتةً لا أكثر ....</div>
+                    <div class="writing-card">ينظرونَ إلى مدى النضج الذي أمتلكه لا يعلمون مدى قساوة الأيام التي رافقتني ...</div>
+                    <div class="writing-card">عِندما بدأَ بالتحديقِ بعيناي أدكتُ كم أنني مغرمةٌ بقلبه ..</div>
+                    <div class="writing-card">بينَ ثنايا عيناها رأيتُ كسرِها ...</div>
+                    <!-- نصوص إضافية من عندي -->
+                    <div class="writing-card">أكتب لأعيش أكثر من مرة، ولأترك أثراً قبل الرحيل.</div>
+                    <div class="writing-card">الحبر جرح يكتب على الورق، والكلمات ندوب الروح.</div>
+                    <div class="writing-card">الصمت أحياناً يكون أبلغ خطاب، لكن القلم لا يعرف الصمت.</div>
+                    <div class="writing-card">ربما أنا وهم، لكن حروفي حقيقة لا تُنكر.</div>
+                </div>
+                <!-- خلفية متحركة: حروف وكلمات -->
+                <div class="floating-elements writings-bg">
+                    <i class="fas fa-font float-item" style="top: 10%; left: 20%; animation-duration: 10s;"></i>
+                    <i class="fas fa-bold float-item" style="top: 30%; right: 15%; animation-duration: 13s;"></i>
+                    <i class="fas fa-italic float-item" style="bottom: 40%; left: 25%; animation-duration: 11s;"></i>
+                    <i class="fas fa-underline float-item" style="top: 80%; right: 30%; animation-duration: 15s;"></i>
+                    <i class="fas fa-quote-right float-item" style="bottom: 20%; left: 40%; animation-duration: 12s;"></i>
+                    <i class="fas fa-paragraph float-item" style="top: 50%; right: 5%; animation-duration: 14s;"></i>
+                </div>
+            </section>
+
+            <!-- صفحة هدية نثرية -->
+            <section id="giftPage" class="page hidden">
+                <h2 class="section-title"><i class="fas fa-gift"></i> هدية نثرية</h2>
+                <div class="gift-container">
+                    <div class="gift-card">
+                        <p class="gift-message">اكتب اسمك وسأهديك نصاً خاصاً</p>
+                        <input type="text" id="userName" placeholder="اسمك هنا">
+                        <button id="generateGift" class="btn-glass">احصل على هديتك</button>
+                        <div id="giftResult" class="gift-result hidden">
+                            <p id="giftText"></p>
+                            <button id="downloadGift" class="btn-glass"><i class="fas fa-download"></i> حمل كصورة</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- خلفية متحركة: قلوب ونجوم -->
+                <div class="floating-elements gift-bg">
+                    <i class="fas fa-heart float-item" style="top: 20%; left: 10%; animation-duration: 8s;"></i>
+                    <i class="fas fa-star float-item" style="top: 60%; right: 15%; animation-duration: 11s;"></i>
+                    <i class="fas fa-heart float-item" style="top: 30%; right: 25%; animation-duration: 9s;"></i>
+                    <i class="fas fa-star float-item" style="bottom: 20%; left: 20%; animation-duration: 12s;"></i>
+                    <i class="fas fa-heart float-item" style="top: 70%; left: 30%; animation-duration: 10s;"></i>
+                    <i class="fas fa-star float-item" style="bottom: 15%; right: 10%; animation-duration: 14s;"></i>
+                </div>
+            </section>
+
+            <!-- صفحة معلومات الكاتبة -->
+            <section id="authorPage" class="page hidden">
+                <h2 class="section-title"><i class="fas fa-user"></i> الكاتبة</h2>
+                <div class="author-card">
+                    <i class="fas fa-city"></i>
+                    <p>من محافظة العاصمة عمّان، الأردن</p>
+                    <div class="contact-info">
+                        <a href="https://wa.me/962791897479" target="_blank"><i class="fab fa-whatsapp"></i> واتساب: 0791897479</a>
+                        <a href="https://www.instagram.com/a_m25.l?igsh=aDZvYm84ajVrNWMy" target="_blank"><i class="fab fa-instagram"></i> انستغرام</a>
+                    </div>
+                </div>
+                <!-- خلفية متحركة: أضواء مدينة -->
+                <div class="floating-elements author-bg">
+                    <i class="fas fa-building float-item" style="top: 15%; left: 5%; animation-duration: 10s;"></i>
+                    <i class="fas fa-tree float-item" style="top: 40%; right: 10%; animation-duration: 13s;"></i>
+                    <i class="fas fa-moon float-item" style="bottom: 30%; left: 15%; animation-duration: 12s;"></i>
+                    <i class="fas fa-cloud float-item" style="top: 70%; right: 20%; animation-duration: 15s;"></i>
+                    <i class="fas fa-street-view float-item" style="bottom: 10%; left: 30%; animation-duration: 14s;"></i>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
